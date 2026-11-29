@@ -1,4 +1,4 @@
-# La gestión industrial de la quesería
+# La gestión industrial de la quesería (2ª.ed)
 
 **Autor:** Juan Riera  
 **Año:** 2026  
