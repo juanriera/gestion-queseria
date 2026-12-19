@@ -12,7 +12,7 @@
 
 El libro aborda la gestión industrial de la producción quesera desde tres ángulos complementarios (gestión técnica, gestión económica y mejora continua), e incluye algunas ideas sobre la calidad, seguridad alimentaria y gestión medioambiental. 
 
-Se estructura en 20 capítulos, organizados en cuatro partes:
+Se estructura en 20 capítulos, ajustados a los epígrafes principales del curriculum del RD citado, y organizados en cuatro partes:
 
 - **Parte I — Gestión técnica:** el precio de la leche, el balance de materia, el rendimiento quesero, las pérdidas y los indicadores de productividad y eficiencia de los equipos.
 - **Parte II — Gestión económica:** los costes de producción, el escandallo y el presupuesto anual.
@@ -40,7 +40,7 @@ Los archivos CSV usan separador `;` y decimal `,` (formato europeo), codificaci�
 Algunos contenidos se han retirado del repositorio como versión PDF, se pueden encontrar en versión web.
 
 - **Introducción a la tecnologia quesera** está en https://juanriera.github.io/intro-queseria/)
-- **La mejora continua en la producción quesera** es una compilación de contenidos que se propone como referencia para la parte III del módulo de Gestión Industrial de la Quesería, cuyo contenido oficial puede verificarse en el RD citado más arriba. Incluye detalle del código R y Python utilizado en los ejemplos, puede encontrarse en https://juanriera.github.io/mejora-continua/
+- **La mejora continua en la producción quesera** es una compilación de contenidos para el análisis cuantitativo y de datos de producción que se propone como apoyo para la parte III del módulo de Gestión Industrial de la Quesería, cuyo contenido oficial puede verificarse en el RD citado más arriba. Incluye detalle del código R y Python utilizado en los ejemplos. Está en https://juanriera.github.io/mejora-continua/
 
 ---
 
