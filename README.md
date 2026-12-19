@@ -26,8 +26,6 @@ El hilo conductor puede resumirse en tres verbos: **medir** (parte I), **valoriz
 ## Contenido adicional
 
 - **Fichas de diagnóstico en tecnología quesera** es una relación de fichas con  algunos de los principales problemas en la tecnología quesera que dan lugar a defectos en el queso. Se indican posibles causas y acciones para su corrección. El libro está basado en McSweeney(2007): *Cheese Problems Solved*, CRC Press LLC.
-- **Introducción a la tecnologia quesera** es un pequeño documento que trata de manera muy resumida los principales conceptos que deben formar parte de la enseñanza y aprendizaje de la tecnología quesera.
-- **La mejora continua en la producción quesera** es una compilación de contenidos que se propone como referencia para la parte III del módulo de Gestión Industrial de la Quesería, cuyo contenido oficial puede verificarse en el RD citado más arriba. Existe una versión web de este documento que incluye detalle del código R y Python utilizado en los ejemplos (https://juanriera.github.io/mejora-continua/)
 - **Manual de costes y rendimiento quesero** es un resumen del capítulo de costes y rendimiento del libro, estructurado para facilitar su utilización en el aula. Utiliza varios de los ejemplos que se incluyen en las hojas de cálculo adjuntas.
 - La carpeta **`recursos`** contiene varias hojas de cálculo utilizadas en estos documentos como ejemplos y modelos de cálculo:
   - `01-precio-leche.xlsx`: Hoja Excel con un ejemplo de cálculo del precio de la leche según lo explicado en el capítulo 3 del libro.
@@ -36,6 +34,11 @@ El hilo conductor puede resumirse en tres verbos: **medir** (parte I), **valoriz
   - `04-balance_materia_semanal.csv`: Un balance de materia semanal a partir de las entradas de leche y datos de fabricación, para su exploracion con la hoja de cálculo.
   - `05-ejemplo-std-tecnico.xlsx`: Hoja de cálculo con un modelo de estándar técnico para comprender el ejemplo del capítulo 5 del libro .
   - `06-analisis-desviaciones-rendimientos_2x2.xlsx`: Un ejemplo en hoja de cálculo para analizar las desviaciones de rendimiento y consumo de materia respecto a un estándar. Se corresponde con el ejemplo del capítulo 5 (apdo 5.7).
+
+Algunos contenidos se han retirado del repositorio como versión PDF, se pueden encontrar en versión web.
+
+- **Introducción a la tecnologia quesera** está en https://juanriera.github.io/intro-queseria/)
+- **La mejora continua en la producción quesera** es una compilación de contenidos que se propone como referencia para la parte III del módulo de Gestión Industrial de la Quesería, cuyo contenido oficial puede verificarse en el RD citado más arriba. Incluye detalle del código R y Python utilizado en los ejemplos, puede encontrarse en https://juanriera.github.io/mejora-continua/
 
 Los archivos CSV usan separador `;` y decimal `,` (formato europeo), codificación ISO-8859-1, compatibles con Excel en español y con `read_csv2()` de R.
 
