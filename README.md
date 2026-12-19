@@ -34,6 +34,7 @@ El hilo conductor puede resumirse en tres verbos: **medir** (parte I), **valoriz
   - `04-balance_materia_semanal.csv`: Un balance de materia semanal a partir de las entradas de leche y datos de fabricación, para su exploracion con la hoja de cálculo.
   - `05-ejemplo-std-tecnico.xlsx`: Hoja de cálculo con un modelo de estándar técnico para comprender el ejemplo del capítulo 5 del libro .
   - `06-analisis-desviaciones-rendimientos_2x2.xlsx`: Un ejemplo en hoja de cálculo para analizar las desviaciones de rendimiento y consumo de materia respecto a un estándar. Se corresponde con el ejemplo del capítulo 5 (apdo 5.7).
+
 Los archivos CSV usan separador `;` y decimal `,` (formato europeo), codificación ISO-8859-1, compatibles con Excel en español y con `read_csv2()` de R.
 
 Algunos contenidos se han retirado del repositorio como versión PDF, se pueden encontrar en versión web.
